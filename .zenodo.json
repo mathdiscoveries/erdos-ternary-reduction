@@ -1,0 +1,27 @@
+{
+  "title": "A Conditional Fourier Reduction for Erdos's Ternary-Digit Problem (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization of a conditional Fourier reduction for Erdos's ternary-digit problem (all 6 analytic/algebraic main theorems, Vaaler Beurling-Selberg majorant from scratch, atomic LagariasIrrationalityMeasure on kappa=13.3 specializations, 47 compared theorems, 184 audited declarations). Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion paper: https://mathdiscoveries.org/results/erdos-ternary-reduction.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "Erdos ternary-digit conjecture",
+    "Beurling-Selberg majorant",
+    "exponential sums",
+    "number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1112/jlms/jdn080",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

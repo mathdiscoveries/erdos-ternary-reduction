@@ -1,0 +1,308 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Conditional Fourier Reduction for Erdos's Ternary-Digit Problem"
+  description: >-
+    Pure-kernel Lean 4 (v4.35.0) + Mathlib formalization of a conditional Fourier
+    reduction for Erdos's ternary-digit problem on 2^n. Proves all six analytic
+    and algebraic main theorems of the companion paper: primitive-root tail-set
+    lifting and character-sum recursion (Lemma 6), the Fejer mean-square bridge
+    to 3-adic Cantor autocorrelations and DFT equivalence (Proposition 4),
+    Vaaler's extremal Beurling-Selberg trigonometric majorant/minorant proved
+    from scratch and the two-sided leading-digit arc discrepancy bound
+    (Proposition 2), conditional power-saving exponent bounds under Hypotheses
+    W_2(delta) and W(delta) (Corollary 3), the finite Fourier tail bound
+    (Proposition 5), and the conditional saving theorem reducing E(X) << X^beta
+    below log_3 2 to open Hypothesis Psi(c) (Theorem 1; Lagarias's kappa = 13.3
+    bound enters solely as the atomic hypothesis LagariasIrrationalityMeasure on
+    those specializations), plus finite witnesses through n <= 1000, R_1..R_4,
+    kappa_t(2) = Fib(t), Parseval, Riesz 6^m, and 6-digit safe bounds (47
+    compared theorems, 184 audited decls). Companion paper (6/7 main Lean 4,
+    1/7 cert + partial Lean; Hypothesis Psi(c) open):
+    https://mathdiscoveries.org/results/erdos-ternary-reduction.
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A63", "11L07", "11J71", "68V20"]
+
+sources:
+  - title: "A Conditional Fourier Reduction for Erdos's Ternary-Digit Problem"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/erdos-ternary-reduction"
+    type: paper
+    location: "https://mathdiscoveries.org/results/erdos-ternary-reduction"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion Draft 2 preprint. Pure-kernel Lean 4 proves 6 of 7 main results
+      completely (Theorems/Propositions 1-6, including Vaaler's Beurling-Selberg
+      majorant from scratch; Lagarias's kappa = 13.3 bound isolated as sole
+      atomic hypothesis LagariasIrrationalityMeasure on the concrete kappa = 13.3
+      specializations) plus exact finite witnesses of Proposition 7 (184 audited
+      declarations, 47 compared theorems, 0 sorry, 0 native_decide, standard
+      axioms only). Empirical t, k <= 14 FFT/Weyl tables, 60-digit constants,
+      and 4 planted-fault controls remain in recompute.py; Hypothesis Psi(c) is
+      open. Generated and checked by AI research agents built and directed by
+      Tyler B. Hughes. No human mathematician has yet refereed the proof.
+
+  - title: "Ternary expansions of powers of 2"
+    authors:
+      - "Jeffrey C. Lagarias"
+    id: "https://doi.org/10.1112/jlms/jdn080"
+    type: paper
+    location: "Journal of the London Mathematical Society 79(3) (2009), 562-588 (arXiv:math/0512006)"
+    relationship: independently-proves
+    note: >-
+      Theorem 1.4 (E(X) <= 2 X^(log_3 2)) is proved independently in pure-kernel
+      Lean 4 (lagarias_E_le_two_rpow_alpha); Lemma 2.2(1) (effective irrationality
+      measure kappa = 13.3, c_0 = 1/1200) enters solely as the atomic hypothesis
+      LagariasIrrationalityMeasure on the two concrete kappa = 13.3 specializations.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proves all 47 compared theorems in pure-kernel Lean 4.35 + Mathlib (0 sorry,
+    0 native_decide, standard axioms propext, Classical.choice, Quot.sound only;
+    184 audited declarations across ErdosTernaryReduction). Vaaler's extremal
+    Beurling-Selberg polynomials are proved from scratch; Lagarias (2009) Lemma
+    2.2(1) enters only as the atomic Prop LagariasIrrationalityMeasure on the
+    two kappa = 13.3 specializations. Empirical t, k <= 14 tables and 60-digit
+    constants remain in recompute.py; Hypothesis Psi(c) remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agent pipeline built and directed by Tyler B. Hughes"
+      tool_setup: "Autonomous Lean 4 formalizer and blind cross-family Anthropic statement-fidelity auditor."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel Lean 4 formalization of the conditional Fourier reduction for Erdos's ternary-digit problem."
+  spend_usd: "not tracked"
+  notes: "Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: >-
+    The empirical t, k <= 14 FFT/Weyl tables, 60-digit decimals, and 4
+    planted-fault controls in Proposition 7 remain in recompute.py (Lean 4
+    certifies the exact witnesses, n <= 1000, R_1..R_4, kappa_t(2) = Fib(t),
+    Parseval, Riesz 6^m, and 6-digit safe bounds). The two concrete kappa = 13.3
+    specializations of Theorem 1 take Lagarias's effective irrationality measure
+    (Lagarias 2009 Lemma 2.2(1)) as the sole atomic literature hypothesis
+    LagariasIrrationalityMeasure. Hypothesis Psi(c) remains open.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "Independent blind cross-family Anthropic statement-fidelity auditor and referee"
+  notes: >-
+    Statement fidelity audited blind cross-family (Anthropic auditor, Google
+    formalizer; 6/6 Lean main claims EXACT). Mechanical checking via Lean 4.35
+    and Palomar preflight. No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "ErdosTernaryReduction"
+  statements:
+    - source: "Compared theorem isTwoFreeFuel_eq_true_iff"
+      lean: "ErdosTernaryReduction.isTwoFreeFuel_eq_true_iff"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem lt_three_pow_succ"
+      lean: "ErdosTernaryReduction.lt_three_pow_succ"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem witness_pow0_twoFree"
+      lean: "ErdosTernaryReduction.witness_pow0_twoFree"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem witness_pow2_twoFree"
+      lean: "ErdosTernaryReduction.witness_pow2_twoFree"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem witness_pow8_twoFree"
+      lean: "ErdosTernaryReduction.witness_pow8_twoFree"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem witness_pow9_not_twoFree"
+      lean: "ErdosTernaryReduction.witness_pow9_not_twoFree"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem witness_pow10_not_twoFree"
+      lean: "ErdosTernaryReduction.witness_pow10_not_twoFree"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem twoFree_exponents_le_1000"
+      lean: "ErdosTernaryReduction.twoFree_exponents_le_1000"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem E_nat_1001"
+      lean: "ErdosTernaryReduction.E_nat_1001"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem R_one_eq"
+      lean: "ErdosTernaryReduction.R_one_eq"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem R_two_eq"
+      lean: "ErdosTernaryReduction.R_two_eq"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem R_three_eq"
+      lean: "ErdosTernaryReduction.R_three_eq"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem R_four_eq"
+      lean: "ErdosTernaryReduction.R_four_eq"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem two_pow_u_eq"
+      lean: "ErdosTernaryReduction.two_pow_u_eq"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem orderOf_two_mod_three_pow"
+      lean: "ErdosTernaryReduction.orderOf_two_mod_three_pow"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem image_R_two_pow_eq_F"
+      lean: "ErdosTernaryReduction.image_R_two_pow_eq_F"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem card_R"
+      lean: "ErdosTernaryReduction.card_R"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem even_of_mem_R"
+      lean: "ErdosTernaryReduction.even_of_mem_R"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem lagarias_E_le_two_rpow_alpha"
+      lean: "ErdosTernaryReduction.lagarias_E_le_two_rpow_alpha"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem card_lifts_R"
+      lean: "ErdosTernaryReduction.card_lifts_R"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem S_succ_recursion"
+      lean: "ErdosTernaryReduction.S_succ_recursion"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem parseval_S"
+      lean: "ErdosTernaryReduction.parseval_S"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem kappa_two_eq_fib"
+      lean: "ErdosTernaryReduction.kappa_two_eq_fib"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_bridge_fejer"
+      lean: "ErdosTernaryReduction.prop_bridge_fejer"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_bridge_kappa_zero"
+      lean: "ErdosTernaryReduction.prop_bridge_kappa_zero"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_bridge_kappa_odd"
+      lean: "ErdosTernaryReduction.prop_bridge_kappa_odd"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_bridge_kappa_wrap"
+      lean: "ErdosTernaryReduction.prop_bridge_kappa_wrap"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_bridge_char_sq"
+      lean: "ErdosTernaryReduction.prop_bridge_char_sq"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem hypPsi_iff_kappa_dft"
+      lean: "ErdosTernaryReduction.hypPsi_iff_kappa_dft"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem riesz_product_parseval"
+      lean: "ErdosTernaryReduction.riesz_product_parseval"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem beurling_selberg_arc_discrepancy"
+      lean: "ErdosTernaryReduction.beurling_selberg_arc_discrepancy"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem q_measure_le"
+      lean: "ErdosTernaryReduction.q_measure_le"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_majorant"
+      lean: "ErdosTernaryReduction.prop_majorant"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem delta_lt_one_of_hypW2"
+      lean: "ErdosTernaryReduction.delta_lt_one_of_hypW2"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem delta_lt_one_of_hypW"
+      lean: "ErdosTernaryReduction.delta_lt_one_of_hypW"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem cor_w2_saving"
+      lean: "ErdosTernaryReduction.cor_w2_saving"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem cor_w_pointwise_saving"
+      lean: "ErdosTernaryReduction.cor_w_pointwise_saving"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem prop_fourier_tail"
+      lean: "ErdosTernaryReduction.prop_fourier_tail"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem betaStar_lt_alpha"
+      lean: "ErdosTernaryReduction.betaStar_lt_alpha"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thm_conditional_saving_W"
+      lean: "ErdosTernaryReduction.thm_conditional_saving_W"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thm_conditional_saving"
+      lean: "ErdosTernaryReduction.thm_conditional_saving"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem numerical_bounds_lagarias_half"
+      lean: "ErdosTernaryReduction.numerical_bounds_lagarias_half"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem numerical_bounds_lagarias_035"
+      lean: "ErdosTernaryReduction.numerical_bounds_lagarias_035"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem numerical_bounds_optimal_half"
+      lean: "ErdosTernaryReduction.numerical_bounds_optimal_half"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thm_conditional_saving_lagarias_half"
+      lean: "ErdosTernaryReduction.thm_conditional_saving_lagarias_half"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thm_conditional_saving_lagarias_035"
+      lean: "ErdosTernaryReduction.thm_conditional_saving_lagarias_035"
+      module: "Challenge"
+      status: proved
+    - source: "Compared theorem thm_conditional_saving_optimal_kappa"
+      lean: "ErdosTernaryReduction.thm_conditional_saving_optimal_kappa"
+      module: "Challenge"
+      status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib."

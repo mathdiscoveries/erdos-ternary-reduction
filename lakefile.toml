@@ -1,0 +1,21 @@
+name = "erdos-ternary-reduction"
+version = "0.1.0"
+defaultTargets = ["ErdosTernaryReduction", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "ErdosTernaryReduction"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
