@@ -18,9 +18,9 @@ project:
     bound enters solely as the atomic hypothesis LagariasIrrationalityMeasure on
     those specializations), plus finite witnesses through n <= 1000, R_1..R_4,
     kappa_t(2) = Fib(t), Parseval, Riesz 6^m, and 6-digit safe bounds (47
-    compared theorems, 184 audited decls). Companion paper (6/7 main Lean 4,
-    1/7 cert + partial Lean; Hypothesis Psi(c) open):
-    https://mathdiscoveries.org/results/erdos-ternary-reduction.
+    compared theorems, 184 audited decls in companion archive). Companion paper
+    (6/7 main Lean 4, 1/7 cert + partial Lean; Hypothesis Psi(c) open;
+    Unrefereed): https://mathdiscoveries.org/results/erdos-ternary-reduction
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -41,9 +41,9 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Companion Draft 2 preprint. Pure-kernel Lean 4 proves 6 of 7 main results
-      completely (Theorems/Propositions 1-6, including Vaaler's Beurling-Selberg
-      majorant from scratch; Lagarias's kappa = 13.3 bound isolated as sole
+      Companion version 2 preprint. Pure-kernel Lean 4 proves 6 of 7 main results
+      completely (Results 1-6: Thm. 1, Props. 2, 4, 5, Cor. 3, Lem. 6, including
+      Vaaler's Beurling-Selberg majorant from scratch; Lagarias's kappa = 13.3 bound isolated as sole
       atomic hypothesis LagariasIrrationalityMeasure on the concrete kappa = 13.3
       specializations) plus exact finite witnesses of Proposition 7 (184 audited
       declarations, 47 compared theorems, 0 sorry, 0 native_decide, standard

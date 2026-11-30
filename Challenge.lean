@@ -72,7 +72,7 @@ noncomputable def e (x : ℝ) : ℂ :=
   Complex.exp ((2 * Real.pi * x : ℝ) * Complex.I)
 
 noncomputable def distToInt (x : ℝ) : ℝ :=
-  |x - (round x : ℝ)|
+  abs (x - (round x : ℝ))
 
 noncomputable def W (t : ℕ) (h : ℤ) : ℂ :=
   ∑ r ∈ R t, e ((h : ℝ) * (r : ℝ) * alpha)

@@ -375,7 +375,7 @@ theorem norm_e_sub_one (x : ℝ) : ‖e x - 1‖ = 2 * |Real.sin (Real.pi * x)| 
 
 /-- Distance to the nearest integer: `‖x‖ = min_{m ∈ ℤ} |x - m| = |x - round x|`. -/
 noncomputable def distToInt (x : ℝ) : ℝ :=
-  |x - (round x : ℝ)|
+  abs (x - (round x : ℝ))
 
 theorem distToInt_nonneg (x : ℝ) : 0 ≤ distToInt x := abs_nonneg _
 
