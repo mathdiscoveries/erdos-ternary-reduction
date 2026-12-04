@@ -11,3 +11,7 @@ Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization of the conditional Fourie
 ```sh
 lake build
 ```
+
+## Prior Work and Antecedents
+
+- **Jeffrey C. Lagarias**, *"Ternary expansions of powers of 2"* (`https://doi.org/10.1112/jlms/jdn080`) — Theorem 1.4 (E(X) <= 2 X^(log_3 2)) is proved independently in pure-kernel Lean 4 (lagarias_E_le_two_rpow_alpha); Lemma 2.2(1) (effective irrationality measure kappa = 13.3, c_0 = 1/1200) enters solely as the atomic hypothesis LagariasIrrationalityMeasure...
