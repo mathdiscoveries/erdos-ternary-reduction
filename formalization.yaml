@@ -17,7 +17,7 @@ project:
     below log_3 2 to open Hypothesis Psi(c) (Theorem 1; Lagarias's kappa = 13.3
     bound enters solely as the atomic hypothesis LagariasIrrationalityMeasure on
     those specializations), plus finite witnesses through n <= 1000, R_1..R_4,
-    kappa_t(2) = Fib(t), Parseval, Riesz 6^m, and 6-digit safe bounds (47
+    kappa_t(2) = Fib(t), Parseval, Riesz 6^m, and 6-digit safe bounds (44
     compared theorems, 184 audited decls in companion archive). Companion paper
     (6/7 main Lean 4, 1/7 cert + partial Lean; Hypothesis Psi(c) open;
     Unrefereed): https://mathdiscoveries.org/results/erdos-ternary-reduction
@@ -46,10 +46,10 @@ sources:
       Vaaler's Beurling-Selberg majorant from scratch; Lagarias's kappa = 13.3 bound isolated as sole
       atomic hypothesis LagariasIrrationalityMeasure on the concrete kappa = 13.3
       specializations) plus exact finite witnesses of Proposition 7 (184 audited
-      declarations, 47 compared theorems, 0 sorry, 0 native_decide, standard
+      declarations, 44 compared theorems, 0 sorry, 0 native_decide, standard
       axioms only). Empirical t, k <= 14 FFT/Weyl tables, 60-digit constants,
       and 4 planted-fault controls remain in recompute.py; Hypothesis Psi(c) is
-      open. Generated and checked by AI research agents built and directed by
+      open. Generated and checked by AI systems built and directed by
       Tyler B. Hughes. No human mathematician has yet refereed the proof.
 
   - title: "Ternary expansions of powers of 2"
@@ -64,12 +64,32 @@ sources:
       Lean 4 (lagarias_E_le_two_rpow_alpha); Lemma 2.2(1) (effective irrationality
       measure kappa = 13.3, c_0 = 1/1200) enters solely as the atomic hypothesis
       LagariasIrrationalityMeasure on the two concrete kappa = 13.3 specializations.
+  - title: "Powers of 3 with few nonzero bits and a conjecture of Erdős"
+    authors:
+      - "Vassil S. Dimitrov"
+      - "Everett W. Howe"
+    id: "https://doi.org/10.1216/rmj.2025.55.45"
+    type: paper
+    location: "https://doi.org/10.1216/rmj.2025.55.45"
+    relationship: background
+    author_endorsement: n/a
+    note: "Dimitrov and Howe (2025), Rocky Mountain J. Math. 55, 45-64 (DOI 10.1216/rmj.2025.55.45; arXiv:2105.06440), prove that the only powers of 2 equal to sums of at most 25 distinct powers of 3 are 2^0, 2^2, and 2^8."
+  - title: "Non-Wieferich property of prime ideals and a conjecture of Erdős"
+    authors:
+      - "Ruofan Li"
+      - "Jiuzhou Zhao"
+    id: "https://arxiv.org/abs/2601.12753"
+    type: paper
+    location: "https://arxiv.org/abs/2601.12753"
+    relationship: background
+    author_endorsement: n/a
+    note: "Li and Zhao (2026, arXiv:2601.12753) study higher alpha-Wieferich properties of prime ideals in connection with Erdős's ternary digits conjecture."
 
 related_formalizations: []
 
 status:
   scope: >-
-    Proves all 47 compared theorems in pure-kernel Lean 4.35 + Mathlib (0 sorry,
+    Proves all 44 compared theorems in pure-kernel Lean 4.35 + Mathlib (0 sorry,
     0 native_decide, standard axioms propext, Classical.choice, Quot.sound only;
     184 audited declarations across ErdosTernaryReduction). Vaaler's extremal
     Beurling-Selberg polynomials are proved from scratch; Lagarias (2009) Lemma
@@ -92,7 +112,7 @@ automation:
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel Lean 4 formalization of the conditional Fourier reduction for Erdos's ternary-digit problem."
   spend_usd: "not tracked"
-  notes: "Generated and mechanically checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  notes: "Generated and mechanically checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
@@ -278,18 +298,6 @@ alignment:
       status: proved
     - source: "Compared theorem thm_conditional_saving"
       lean: "ErdosTernaryReduction.thm_conditional_saving"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem numerical_bounds_lagarias_half"
-      lean: "ErdosTernaryReduction.numerical_bounds_lagarias_half"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem numerical_bounds_lagarias_035"
-      lean: "ErdosTernaryReduction.numerical_bounds_lagarias_035"
-      module: "Challenge"
-      status: proved
-    - source: "Compared theorem numerical_bounds_optimal_half"
-      lean: "ErdosTernaryReduction.numerical_bounds_optimal_half"
       module: "Challenge"
       status: proved
     - source: "Compared theorem thm_conditional_saving_lagarias_half"

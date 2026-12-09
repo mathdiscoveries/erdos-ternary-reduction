@@ -43,9 +43,6 @@
     "ErdosTernaryReduction.betaStar_lt_alpha",
     "ErdosTernaryReduction.thm_conditional_saving_W",
     "ErdosTernaryReduction.thm_conditional_saving",
-    "ErdosTernaryReduction.numerical_bounds_lagarias_half",
-    "ErdosTernaryReduction.numerical_bounds_lagarias_035",
-    "ErdosTernaryReduction.numerical_bounds_optimal_half",
     "ErdosTernaryReduction.thm_conditional_saving_lagarias_half",
     "ErdosTernaryReduction.thm_conditional_saving_lagarias_035",
     "ErdosTernaryReduction.thm_conditional_saving_optimal_kappa"

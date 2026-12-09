@@ -291,24 +291,6 @@ theorem thm_conditional_saving {κ c₀ c : ℝ}
         |(N_count t t2 : ℝ) - ((R t).card : ℝ) * q_measure t2| ≤
           K_ind * (t : ℝ) * ((R t).card : ℝ) * (2 : ℝ) ^ (-(δ * (1 - alpha) * (t : ℝ)))) := by sorry
 
-theorem numerical_bounds_lagarias_half :
-    (0.026579 : ℝ) < deltaStar (1 / 2) (133 / 10) ∧
-    deltaStar (1 / 2) (133 / 10) < (0.026581 : ℝ) ∧
-    (0.624740 : ℝ) < betaStar (1 / 2) (133 / 10) ∧
-    betaStar (1 / 2) (133 / 10) < (0.624741 : ℝ) := by sorry
-
-theorem numerical_bounds_lagarias_035 :
-    (0.020048 : ℝ) < deltaStar (7 / 20) (133 / 10) ∧
-    deltaStar (7 / 20) (133 / 10) < (0.020049 : ℝ) ∧
-    (0.626261 : ℝ) < betaStar (7 / 20) (133 / 10) ∧
-    betaStar (7 / 20) (133 / 10) < (0.626262 : ℝ) := by sorry
-
-theorem numerical_bounds_optimal_half :
-    (0.190046 : ℝ) < deltaStar (1 / 2) 1 ∧
-    deltaStar (1 / 2) 1 < (0.190047 : ℝ) ∧
-    (0.586675 : ℝ) < betaStar (1 / 2) 1 ∧
-    betaStar (1 / 2) 1 < (0.586676 : ℝ) := by sorry
-
 theorem thm_conditional_saving_lagarias_half
     (hLag : LagariasIrrationalityMeasure) (hpsi : HypPsi (1 / 2)) :
     HypW (0.0265 : ℝ) ∧

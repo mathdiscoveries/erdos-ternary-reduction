@@ -3,8 +3,8 @@
 Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization of the conditional Fourier reduction for Erdős's ternary-digit problem on `2^n`, proving all six analytic and algebraic main theorems (including Vaaler's extremal Beurling–Selberg trigonometric polynomials from scratch, isolating Lagarias's `kappa = 13.3` bound as the sole atomic hypothesis `LagariasIrrationalityMeasure` on those specializations) plus exact finite witnesses through `n <= 1000`, `R_1..R_4`, `kappa_t(2) = Fib(t)`, Parseval, Riesz `6^m`, and 6-digit safe bounds.
 
 - **Companion paper & verification archive:** https://mathdiscoveries.org/results/erdos-ternary-reduction
-- **Coverage:** 6 of 7 main preprint results completely in pure-kernel Lean 4 + 1 of 7 (`prop:finite-verify`) by certificate with partial Lean (`47` compared theorems in `Challenge.lean` / `Solution.lean` / `comparator.json`; `184` audited declarations in the companion verification archive; `0 sorry`, `0 native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only). Hypothesis `Psi(c)` remains open.
-- **Author & status:** Directed by Tyler B. Hughes; generated and mechanically checked by AI research agents. No human mathematician has yet refereed the proof.
+- **Coverage:** 6 of 7 main preprint results completely in pure-kernel Lean 4 + 1 of 7 (`prop:finite-verify`) by certificate with partial Lean (`44` compared theorems in `Challenge.lean` / `Solution.lean` / `comparator.json`; `184` audited declarations in the companion verification archive; `0 sorry`, `0 native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only). Hypothesis `Psi(c)` remains open.
+- **Author & status:** Directed by Tyler B. Hughes; generated and mechanically checked by AI systems. No human mathematician has yet refereed the proof.
 
 ## Build
 
@@ -14,4 +14,6 @@ lake build
 
 ## Prior Work and Antecedents
 
-- **Jeffrey C. Lagarias**, *"Ternary expansions of powers of 2"* (`https://doi.org/10.1112/jlms/jdn080`) — Theorem 1.4 (E(X) <= 2 X^(log_3 2)) is proved independently in pure-kernel Lean 4 (lagarias_E_le_two_rpow_alpha); Lemma 2.2(1) (effective irrationality measure kappa = 13.3, c_0 = 1/1200) enters solely as the atomic hypothesis LagariasIrrationalityMeasure...
+- **Jeffrey C. Lagarias**, *"Ternary expansions of powers of 2"* ([arXiv:math/0512006](https://arxiv.org/abs/math/0512006), [doi:10.1112/jlms/jdn080](https://doi.org/10.1112/jlms/jdn080)) — Theorem 1.4 (E(X) <= 2 X^(log_3 2)) is proved independently in pure-kernel Lean 4 (lagarias_E_le_two_rpow_alpha); Lemma 2.2(1) (effective irrationality measure kappa = 13.3, c_0 = 1/1200) enters solely as the atomic hypothesis LagariasIrrationalityMeasure on the two concrete kappa = 13.3 specializations.
+- **Vassil S. Dimitrov, Everett W. Howe**, *"Powers of 3 with few nonzero bits and a conjecture of Erdős"* ([arXiv:2105.06440](https://arxiv.org/abs/2105.06440), [doi:10.1216/rmj.2025.55.45](https://doi.org/10.1216/rmj.2025.55.45)) — Dimitrov and Howe (2025), Rocky Mountain J. Math. 55, 45-64 (DOI 10.1216/rmj.2025.55.45; arXiv:2105.06440), prove that the only powers of 2 equal to sums of at most 25 distinct powers of 3 are 2^0, 2^2, and 2^8.
+- **Ruofan Li, Jiuzhou Zhao**, *"Non-Wieferich property of prime ideals and a conjecture of Erdős"* ([arXiv:2601.12753](https://arxiv.org/abs/2601.12753)) — Li and Zhao (2026, arXiv:2601.12753) study higher alpha-Wieferich properties of prime ideals in connection with Erdős's ternary digits conjecture.
