@@ -84,6 +84,91 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Li and Zhao (2026, arXiv:2601.12753) study higher alpha-Wieferich properties of prime ideals in connection with Erdős's ternary digits conjecture."
+  - title: "Intersections of multiplicative translates of 3-adic Cantor sets"
+    authors:
+      - "William C. Abram"
+      - "Jeffrey C. Lagarias"
+    id: "https://doi.org/10.4171/JFG/11"
+    type: paper
+    location: "Journal of Fractal Geometry 1 (2014), no. 4, 349-390; https://arxiv.org/abs/1308.3133"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv v1 PDF). Background reference on 3-adic Cantor set intersections cited in the companion paper."
+  - title: "Intersections of multiplicative translates of 3-adic Cantor sets II: Two infinite families"
+    authors:
+      - "William C. Abram"
+      - "Artem Bolshakov"
+      - "Jeffrey C. Lagarias"
+    id: "https://doi.org/10.1080/10586458.2016.1205532"
+    type: paper
+    location: "Experimental Mathematics 26 (2017), no. 4, 468-489; https://arxiv.org/abs/1508.05967"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background reference on 3-adic Cantor set intersections cited in the companion paper."
+  - title: "Primes with restricted digits"
+    authors:
+      - "James Maynard"
+    id: "https://doi.org/10.1007/s00222-019-00865-6"
+    type: paper
+    location: "Inventiones Mathematicae 217 (2019), no. 1, 127-218; https://arxiv.org/abs/1604.01041"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv v2 PDF). Fourier L^1 Riesz-product background cited in the companion paper."
+  - title: "On two conjectures concerning the ternary digits of powers of two"
+    authors:
+      - "Robert I. Saye"
+    id: "https://arxiv.org/abs/2202.13256"
+    type: paper
+    location: "Journal of Integer Sequences 25 (2022), no. 3, 1-9; arXiv:2202.13256"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv v2 PDF). Computational verification of Erdos's ternary-digit conjecture cited as background in the companion paper."
+  - title: "Ternary digits of powers of two"
+    authors:
+      - "Christian Roettger"
+      - "Xuyi Ren"
+    id: "https://arxiv.org/abs/2511.03861"
+    type: paper
+    location: "Preprint (2025), arXiv:2511.03861"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv v1 PDF). Leading-digit Benford statistics background cited in Section 6 of the companion paper."
+  - title: "Repunit coordinates for the Erdős ternary-digit problem"
+    authors:
+      - "Michael A. Idowu"
+    id: "https://arxiv.org/abs/2610.03789"
+    type: paper
+    location: "Preprint (2026), arXiv:2610.03789"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv HTML). Base-4 repunit coordinate formulation cited as background in Section 6 of the companion paper."
+  - title: "Some unconventional problems in number theory"
+    authors:
+      - "Paul Erdős"
+    id: "https://doi.org/10.1080/0025570X.1979.11976756"
+    type: paper
+    location: "Mathematics Magazine 52 (1979), no. 2, 67-70"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Original article paywalled and not read; statement checked via Lagarias (2009), Saye (2022), Dimitrov-Howe (2025), and Li-Zhao (2026). Poses the conjecture that 2^n contains a ternary digit 2 for every n > 8."
+  - title: "Ten Lectures on the Interface Between Analytic Number Theory and Harmonic Analysis"
+    authors:
+      - "Hugh L. Montgomery"
+    id: "https://doi.org/10.1090/cbms/084"
+    type: book
+    location: "CBMS Regional Conference Series in Mathematics, Vol. 84, AMS, Providence, RI, 1994"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Original book gated and not read; cited solely as a standard textbook account of Beurling-Selberg majorants. Every bound used in this package is proved from scratch in BeurlingSelberg.lean."
+  - title: "Some extremal functions in Fourier analysis"
+    authors:
+      - "Jeffrey D. Vaaler"
+    id: "https://doi.org/10.1090/S0273-0979-1985-15349-2"
+    type: paper
+    location: "Bulletin of the American Mathematical Society 12 (1985), no. 2, 183-216"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Original article gated and not read; cited for Beurling-Selberg extremal trigonometric majorants and minorants. Every bound used in this package is proved from scratch in BeurlingSelberg.lean."
 
 related_formalizations: []
 
@@ -104,7 +189,7 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agent pipeline built and directed by Tyler B. Hughes"
+      framework: "AI systems pipeline built and directed by Tyler B. Hughes"
       tool_setup: "Autonomous Lean 4 formalizer and blind cross-family Anthropic statement-fidelity auditor."
       cost:
         wall_time: "not tracked"
