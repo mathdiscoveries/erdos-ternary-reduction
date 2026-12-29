@@ -1,0 +1,1136 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "pow0_2free",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pow10_tail_head",
+      "ok": true
+    },
+    {
+      "detail": "[0, 2, 8]",
+      "name": "two_free_upto_nmax",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lift_tree_two_of_three",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "card_R",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "R_even",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "order_lift",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_R1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_F1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_R2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_F2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_R3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_F3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_R4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_F4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_R5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_F5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_R6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "brute_F6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bijection_F",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plant_bijection_caught",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fejer_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plant_fejer_caught",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_odd_t12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa_wrap_t14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa2_fib",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kappa8_automaton",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cyclic_fourier",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "arcs_t2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "arcs_t2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "arcs_t2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "arcs_t2_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_no_violations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plant_majorant_caught",
+      "ok": true
+    },
+    {
+      "detail": "[3, 4]",
+      "name": "best_ratio_t2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plant_rational_alpha_caught",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lift_scaling",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lift_recursion",
+      "ok": true
+    },
+    {
+      "detail": "[6, 7, 8, 9, 10]",
+      "name": "resonance_prefix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "resonance_breaks",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tail_sum_exceeds_one",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_parseval_14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_steps_flat",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "riesz_steps_above",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "inv_ln3_below_cap",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "safe_round_lag_half",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "safe_round_lag_035",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "safe_round_opt",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "brute_tmax",
+      "note": "input_param: brute-force depth",
+      "raw": "6"
+    },
+    {
+      "key": "fejer_H1",
+      "note": "input_param: Fejer degree",
+      "raw": "8"
+    },
+    {
+      "key": "fejer_H2",
+      "note": "input_param: Fejer degree",
+      "raw": "64"
+    },
+    {
+      "key": "fejer_thi",
+      "note": "input_param: Fejer t range",
+      "raw": "12"
+    },
+    {
+      "key": "fejer_tlo",
+      "note": "input_param: Fejer t range",
+      "raw": "6"
+    },
+    {
+      "key": "hmax",
+      "note": "input_param: largest h for Weyl sums",
+      "raw": "1024"
+    },
+    {
+      "key": "ms_tlo",
+      "note": "input_param: start of MS_t range",
+      "raw": "11"
+    },
+    {
+      "key": "nmax",
+      "note": "input_param: largest exponent scanned",
+      "raw": "1000"
+    },
+    {
+      "key": "plant_alpha",
+      "note": "input_param: planted rational alpha",
+      "raw": "11/18"
+    },
+    {
+      "key": "prec",
+      "note": "input_param: decimal digits",
+      "raw": "60"
+    },
+    {
+      "key": "riesz_mlo",
+      "note": "input_param: first m of L_1 steps",
+      "raw": "6"
+    },
+    {
+      "key": "tmax",
+      "note": "input_param: largest tail depth",
+      "raw": "14"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "tab_empirical": "4 & 8 & 54 & 0.4087 & 0.3536 & 0.6584 & 0.621 & --- & --- & --- & --- & --- \\\\\n5 & 16 & 162 & 0.3632 & 0.2500 & 0.5342 & 0.680 & --- & --- & --- & --- & --- \\\\\n6 & 32 & 486 & 0.3034 & 0.1768 & 0.4207 & 0.721 & 6 & 0.9998 (527) & 2.064 & 1.082 & 0.971 \\\\\n7 & 64 & 1{,}458 & 0.2772 & 0.1250 & 0.3251 & 0.853 & 7 & 0.9986 (527) & 2.915 & 1.102 & 0.972 \\\\\n8 & 128 & 4{,}374 & 0.2134 & 0.0884 & 0.2478 & 0.861 & 8 & 0.9873 (527) & 4.076 & 1.008 & 0.987 \\\\\n9 & 256 & 13{,}122 & 0.1536 & 0.0625 & 0.1871 & 0.821 & 9 & 0.8870 (527) & 5.179 & 1.494 & 1.111 \\\\\n10 & 512 & 39{,}366 & 0.1334 & 0.0442 & 0.1402 & 0.952 & 10 & 0.2646 (527) & 2.185 & 1.384 & 0.956 \\\\\n11 & 1{,}024 & 118{,}098 & 0.1076 & 0.0312 & 0.1044 & 1.031 & 11 & 0.1135 (182) & 1.325 & 0.873 & 0.867 \\\\\n12 & 2{,}048 & 354{,}294 & 0.0759 & 0.0221 & 0.0774 & 0.981 & 12 & 0.0959 (996) & 1.583 & 0.827 & 0.872 \\\\\n13 & 4{,}096 & 1{,}062{,}882 & 0.0668 & 0.0156 & 0.0571 & 1.170 & 13 & 0.0696 (332) & 1.625 & 0.701 & 0.855 \\\\\n14 & 8{,}192 & 3{,}188{,}646 & 0.0493 & 0.0110 & 0.0420 & 1.173 & 14 & 0.0524 (797) & 1.732 & 0.687 & 0.848 \\\\\n"
+  },
+  "values": {
+    "L_d12": {
+      "auxiliary": false,
+      "key": "L_d12",
+      "note": "L = log_2 3 to 12 digits",
+      "ratio": null,
+      "raw": "1.584962500721",
+      "tex": "1.584962500721",
+      "word": null
+    },
+    "Mt14": {
+      "auxiliary": false,
+      "key": "Mt14",
+      "note": "M_14",
+      "ratio": null,
+      "raw": "0.0524",
+      "tex": "0.0524",
+      "word": null
+    },
+    "R4_list": {
+      "auxiliary": false,
+      "key": "R4_list",
+      "note": "R_4",
+      "ratio": null,
+      "raw": "0, 2, 8, 18, 20, 24, 26, 42",
+      "tex": "0, 2, 8, 18, 20, 24, 26, 42",
+      "word": null
+    },
+    "R_tmax_size": {
+      "auxiliary": false,
+      "key": "R_tmax_size",
+      "note": "|R_14|",
+      "ratio": null,
+      "raw": "8192",
+      "tex": "8192",
+      "word": "eight thousand one hundred ninety-two"
+    },
+    "alpha_1m": {
+      "auxiliary": false,
+      "key": "alpha_1m",
+      "note": "alpha(1 - alpha)",
+      "ratio": null,
+      "raw": "0.232857399629",
+      "tex": "0.232857399629",
+      "word": null
+    },
+    "alpha_d12": {
+      "auxiliary": false,
+      "key": "alpha_d12",
+      "note": "alpha to 12 digits",
+      "ratio": null,
+      "raw": "0.630929753571",
+      "tex": "0.630929753571",
+      "word": null
+    },
+    "b3_pow2": {
+      "auxiliary": false,
+      "key": "b3_pow2",
+      "note": "Base-3 digits of 2^2",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": null
+    },
+    "b3_pow8": {
+      "auxiliary": false,
+      "key": "b3_pow8",
+      "note": "Base-3 digits of 2^8",
+      "ratio": null,
+      "raw": "100111",
+      "tex": "100111",
+      "word": null
+    },
+    "b3_pow9": {
+      "auxiliary": false,
+      "key": "b3_pow9",
+      "note": "Base-3 digits of 2^9",
+      "ratio": null,
+      "raw": "200222",
+      "tex": "200222",
+      "word": null
+    },
+    "best_ratio": {
+      "auxiliary": false,
+      "key": "best_ratio",
+      "note": "Best majorant bound at t = 14 as a fraction of |R_14|",
+      "ratio": null,
+      "raw": "0.42",
+      "tex": "0.42",
+      "word": null
+    },
+    "brute_tmax": {
+      "auxiliary": false,
+      "key": "brute_tmax",
+      "note": "input_param: brute-force depth",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bsafe_lag_035": {
+      "auxiliary": false,
+      "key": "bsafe_lag_035",
+      "note": "safe beta (lag_035)",
+      "ratio": null,
+      "raw": "0.6263",
+      "tex": "0.6263",
+      "word": null
+    },
+    "bsafe_lag_half": {
+      "auxiliary": false,
+      "key": "bsafe_lag_half",
+      "note": "safe beta (lag_half)",
+      "ratio": null,
+      "raw": "0.6248",
+      "tex": "0.6248",
+      "word": null
+    },
+    "bsafe_opt": {
+      "auxiliary": false,
+      "key": "bsafe_opt",
+      "note": "safe beta (opt)",
+      "ratio": null,
+      "raw": "0.5867",
+      "tex": "0.5867",
+      "word": null
+    },
+    "bstar_lag_035": {
+      "auxiliary": false,
+      "key": "bstar_lag_035",
+      "note": "beta* (lag_035)",
+      "ratio": null,
+      "raw": "0.626261348966",
+      "tex": "0.626261348966",
+      "word": null
+    },
+    "bstar_lag_half": {
+      "auxiliary": false,
+      "key": "bstar_lag_half",
+      "note": "beta* (lag_half)",
+      "ratio": null,
+      "raw": "0.624740407688",
+      "tex": "0.624740407688",
+      "word": null
+    },
+    "bstar_opt": {
+      "auxiliary": false,
+      "key": "bstar_opt",
+      "note": "beta* (opt)",
+      "ratio": null,
+      "raw": "0.586675930504",
+      "tex": "0.586675930504",
+      "word": null
+    },
+    "conv_dist": {
+      "auxiliary": false,
+      "key": "conv_dist",
+      "note": "||1054 alpha||",
+      "ratio": null,
+      "raw": "3.9736e-05",
+      "tex": "3.9736 \\times 10^{-5}",
+      "word": null
+    },
+    "conv_q": {
+      "auxiliary": false,
+      "key": "conv_q",
+      "note": "Convergent denominator of alpha",
+      "ratio": null,
+      "raw": "1054",
+      "tex": "1054",
+      "word": "one thousand fifty-four"
+    },
+    "dsafe_lag_035": {
+      "auxiliary": false,
+      "key": "dsafe_lag_035",
+      "note": "safe delta (lag_035)",
+      "ratio": null,
+      "raw": "0.0200",
+      "tex": "0.0200",
+      "word": null
+    },
+    "dsafe_lag_half": {
+      "auxiliary": false,
+      "key": "dsafe_lag_half",
+      "note": "safe delta (lag_half)",
+      "ratio": null,
+      "raw": "0.0265",
+      "tex": "0.0265",
+      "word": null
+    },
+    "dsafe_opt": {
+      "auxiliary": false,
+      "key": "dsafe_opt",
+      "note": "safe delta (opt)",
+      "ratio": null,
+      "raw": "0.1900",
+      "tex": "0.1900",
+      "word": null
+    },
+    "dstar_lag_035": {
+      "auxiliary": false,
+      "key": "dstar_lag_035",
+      "note": "delta* (lag_035)",
+      "ratio": null,
+      "raw": "0.020048341228",
+      "tex": "0.020048341228",
+      "word": null
+    },
+    "dstar_lag_half": {
+      "auxiliary": false,
+      "key": "dstar_lag_half",
+      "note": "delta* (lag_half)",
+      "ratio": null,
+      "raw": "0.026579983686",
+      "tex": "0.026579983686",
+      "word": null
+    },
+    "dstar_opt": {
+      "auxiliary": false,
+      "key": "dstar_opt",
+      "note": "delta* (opt)",
+      "ratio": null,
+      "raw": "0.190046883357",
+      "tex": "0.190046883357",
+      "word": null
+    },
+    "fejer_H1": {
+      "auxiliary": false,
+      "key": "fejer_H1",
+      "note": "input_param: Fejer degree",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "fejer_H2": {
+      "auxiliary": false,
+      "key": "fejer_H2",
+      "note": "input_param: Fejer degree",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "fejer_err": {
+      "auxiliary": false,
+      "key": "fejer_err",
+      "note": "Max relative gap in the Fejer identity",
+      "ratio": null,
+      "raw": "5.94e-14",
+      "tex": "5.94 \\times 10^{-14}",
+      "word": null
+    },
+    "fejer_plant": {
+      "auxiliary": false,
+      "key": "fejer_plant",
+      "note": "Min relative gap with Fejer weights dropped",
+      "ratio": null,
+      "raw": "3.02e-03",
+      "tex": "3.02 \\times 10^{-3}",
+      "word": null
+    },
+    "fejer_thi": {
+      "auxiliary": false,
+      "key": "fejer_thi",
+      "note": "input_param: Fejer t range",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "fejer_tlo": {
+      "auxiliary": false,
+      "key": "fejer_tlo",
+      "note": "input_param: Fejer t range",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "fib_tmax": {
+      "auxiliary": false,
+      "key": "fib_tmax",
+      "note": "kappa_14(2) = Fib_14",
+      "ratio": null,
+      "raw": "377",
+      "tex": "377",
+      "word": "three hundred seventy-seven"
+    },
+    "hmax": {
+      "auxiliary": false,
+      "key": "hmax",
+      "note": "input_param: largest h for Weyl sums",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1024",
+      "word": "one thousand twenty-four"
+    },
+    "inv_ln3": {
+      "auxiliary": false,
+      "key": "inv_ln3",
+      "note": "1/ln 3",
+      "ratio": null,
+      "raw": "0.910239",
+      "tex": "0.910239",
+      "word": null
+    },
+    "inv_sqrt2": {
+      "auxiliary": false,
+      "key": "inv_sqrt2",
+      "note": "2^(-1/2)",
+      "ratio": null,
+      "raw": "0.7071",
+      "tex": "0.7071",
+      "word": null
+    },
+    "maj_cases": {
+      "auxiliary": false,
+      "key": "maj_cases",
+      "note": "Majorant cases (t, t2, H)",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "maj_plant": {
+      "auxiliary": false,
+      "key": "maj_plant",
+      "note": "Planted omitted-W violations",
+      "ratio": "90/90",
+      "raw": "90/90",
+      "tex": "90/90",
+      "word": null
+    },
+    "max_z": {
+      "auxiliary": false,
+      "key": "max_z",
+      "note": "Max Poisson z-score",
+      "ratio": null,
+      "raw": "1.14",
+      "tex": "1.14",
+      "word": null
+    },
+    "ms_hi": {
+      "auxiliary": false,
+      "key": "ms_hi",
+      "note": "max MS_t(1024), t >= 11",
+      "ratio": null,
+      "raw": "0.872",
+      "tex": "0.872",
+      "word": null
+    },
+    "ms_lo": {
+      "auxiliary": false,
+      "key": "ms_lo",
+      "note": "min MS_t(1024), t >= 11",
+      "ratio": null,
+      "raw": "0.848",
+      "tex": "0.848",
+      "word": null
+    },
+    "ms_tlo": {
+      "auxiliary": false,
+      "key": "ms_tlo",
+      "note": "input_param: start of MS_t range",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "nmax": {
+      "auxiliary": false,
+      "key": "nmax",
+      "note": "input_param: largest exponent scanned",
+      "ratio": null,
+      "raw": "1000",
+      "tex": "1000",
+      "word": "one thousand"
+    },
+    "plant_alpha": {
+      "auxiliary": false,
+      "key": "plant_alpha",
+      "note": "input_param: planted rational alpha",
+      "ratio": null,
+      "raw": "11/18",
+      "tex": "11/18",
+      "word": null
+    },
+    "plant_alpha_val": {
+      "auxiliary": false,
+      "key": "plant_alpha_val",
+      "note": "Locked |W_t(1)|/|R_t| under the rational plant",
+      "ratio": null,
+      "raw": "0.383022",
+      "tex": "0.383022",
+      "word": null
+    },
+    "plant_shift_from": {
+      "auxiliary": false,
+      "key": "plant_shift_from",
+      "note": "Largest element of R_4",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "plant_shift_to": {
+      "auxiliary": false,
+      "key": "plant_shift_to",
+      "note": "Planted shifted element",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "plants": {
+      "auxiliary": false,
+      "key": "plants",
+      "note": "Planted faults caught",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "pow8": {
+      "auxiliary": false,
+      "key": "pow8",
+      "note": "2^8",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "pow9": {
+      "auxiliary": false,
+      "key": "pow9",
+      "note": "2^9",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "prec": {
+      "auxiliary": false,
+      "key": "prec",
+      "note": "input_param: decimal digits",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "psi1": {
+      "auxiliary": false,
+      "key": "psi1",
+      "note": "psi(1)",
+      "ratio": null,
+      "raw": "1.0000",
+      "tex": "1.0000",
+      "word": null
+    },
+    "psi14": {
+      "auxiliary": false,
+      "key": "psi14",
+      "note": "psi(14)",
+      "ratio": null,
+      "raw": "0.0493",
+      "tex": "0.0493",
+      "word": null
+    },
+    "psi2": {
+      "auxiliary": false,
+      "key": "psi2",
+      "note": "psi(2)",
+      "ratio": null,
+      "raw": "0.5000",
+      "tex": "0.5000",
+      "word": null
+    },
+    "psi3": {
+      "auxiliary": false,
+      "key": "psi3",
+      "note": "psi(3)",
+      "ratio": null,
+      "raw": "0.4698",
+      "tex": "0.4698",
+      "word": null
+    },
+    "psi4": {
+      "auxiliary": false,
+      "key": "psi4",
+      "note": "psi(4)",
+      "ratio": null,
+      "raw": "0.4087",
+      "tex": "0.4087",
+      "word": null
+    },
+    "psi7": {
+      "auxiliary": false,
+      "key": "psi7",
+      "note": "psi(7)",
+      "ratio": null,
+      "raw": "0.2772",
+      "tex": "0.2772",
+      "word": null
+    },
+    "psi_decay": {
+      "auxiliary": false,
+      "key": "psi_decay",
+      "note": "(psi(14)/psi(7))^(1/7)",
+      "ratio": null,
+      "raw": "0.7813",
+      "tex": "0.7813",
+      "word": null
+    },
+    "psiref_hi": {
+      "auxiliary": false,
+      "key": "psiref_hi",
+      "note": "max psi/ref, k >= 7",
+      "ratio": null,
+      "raw": "1.173",
+      "tex": "1.173",
+      "word": null
+    },
+    "psiref_lo": {
+      "auxiliary": false,
+      "key": "psiref_lo",
+      "note": "min psi/ref, k >= 7",
+      "ratio": null,
+      "raw": "0.821",
+      "tex": "0.821",
+      "word": null
+    },
+    "reson_h": {
+      "auxiliary": false,
+      "key": "reson_h",
+      "note": "Resonant h for small t",
+      "ratio": null,
+      "raw": "527",
+      "tex": "527",
+      "word": "five hundred twenty-seven"
+    },
+    "reson_thi": {
+      "auxiliary": false,
+      "key": "reson_thi",
+      "note": "Last t with argmax at 527",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "riesz_mlo": {
+      "auxiliary": false,
+      "key": "riesz_mlo",
+      "note": "input_param: first m of L_1 steps",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "riesz_ratio": {
+      "auxiliary": false,
+      "key": "riesz_ratio",
+      "note": "L_1 step ratio",
+      "ratio": null,
+      "raw": "3.8899",
+      "tex": "3.8899",
+      "word": null
+    },
+    "saving_lag_half": {
+      "auxiliary": false,
+      "key": "saving_lag_half",
+      "note": "alpha - beta* (lag_half)",
+      "ratio": null,
+      "raw": "0.00619",
+      "tex": "0.00619",
+      "word": null
+    },
+    "saving_opt": {
+      "auxiliary": false,
+      "key": "saving_opt",
+      "note": "alpha - beta* (opt)",
+      "ratio": null,
+      "raw": "0.04425",
+      "tex": "0.04425",
+      "word": null
+    },
+    "suites": {
+      "auxiliary": false,
+      "key": "suites",
+      "note": "Verification suites run",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "tail_sum": {
+      "auxiliary": false,
+      "key": "tail_sum",
+      "note": "Prop. 5 harmonic tail, t=14",
+      "ratio": null,
+      "raw": "1.402",
+      "tex": "1.402",
+      "word": null
+    },
+    "tmax": {
+      "auxiliary": false,
+      "key": "tmax",
+      "note": "input_param: largest tail depth",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "two_sqrt3": {
+      "auxiliary": false,
+      "key": "two_sqrt3",
+      "note": "2 sqrt(3)",
+      "ratio": null,
+      "raw": "3.4641",
+      "tex": "3.4641",
+      "word": null
+    },
+    "twos_pow9": {
+      "auxiliary": false,
+      "key": "twos_pow9",
+      "note": "Number of digits 2 in (2^9)_3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "zpairs": {
+      "auxiliary": false,
+      "key": "zpairs",
+      "note": "Pairs (t, t2) for head-count z-scores",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    }
+  }
+}
