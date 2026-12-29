@@ -169,6 +169,15 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Original article gated and not read; cited for Beurling-Selberg extremal trigonometric majorants and minorants. Every bound used in this package is proved from scratch in BeurlingSelberg.lean."
+  - title: "Ternary expansions of 2^n"
+    authors:
+      - "Han Yu"
+    id: "https://arxiv.org/abs/2611.35742"
+    type: paper
+    location: "Preprint (2026), arXiv:2611.35742"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read (arXiv:2611.35742v1); unrefereed preprint, full text not read. The abstract states an unconditional power saving in the count of n for which 2^n has no ternary digit 2, with an exponent log_3 2 - delta for some delta > 0. Cited as background in Section 6 of the companion paper. Not formalized in this package."
 
 related_formalizations: []
 
